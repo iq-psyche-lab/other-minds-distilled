@@ -1,0 +1,178 @@
+# =============================================================================
+# Other Minds & Social Cognition Distilled — .gitignore  (Psyche L5)
+# =============================================================================
+
+# ── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# Distribution / Packaging
+.Python
+build/
+dist/
+eggs/
+.eggs/
+*.egg-info/
+*.egg
+MANIFEST
+sdist/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ── Jupyter Notebook ─────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# ── NumPy / SciPy cache ──────────────────────────────────────────────────────
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.joblib
+
+# ── 사회 인지 실험 산출물 ────────────────────────────────────────────────────
+# 틀린 믿음 추론, 2차 믿음 재귀, 공감 정확도·격차, 의인화, 시뮬레이션 vs 이론의 직렬화 결과
+tom_runs/              # 틀린 믿음·2차 믿음 추론
+false_belief_logs/     # Sally–Anne·Maxi 과제 시뮬레이션
+empathy_accuracy_runs/ # 공감 정확도·공감 격차
+anthropomorphism_runs/ # Heider–Simmel 의인화 경향
+simulation_vs_theory/  # 시뮬레이션 이론 vs 이론 이론
+social_reasoning_sims/ # 사회적 예측처리·행동 예측
+*.trials
+
+# ── Experiment outputs ───────────────────────────────────────────────────────
+# 생성된 그림 (각 챕터)
+# Ch1: 타인의 마음 문제 지형도 · 인식론적 간극 도식
+# Ch2: ToM 발달 궤적 · 틀린 믿음 과제 · ToM 네트워크(TPJ·mPFC) · 2차 믿음 재귀
+# Ch3: 거울 시스템 지도 · 상관/인과 도식 · 정서/인지 공감 분리 · 공감 역설 곡선
+# Ch4: 시뮬레이션 vs 이론 이론 · 사회적 예측처리 · 스테레오타입 왜곡
+# Ch5: 정서적 공감(섬엽·ACC) · 인지적 공감(TPJ·mPFC) · 공감 피로 · 자폐 공감
+# Ch6: 기본 귀인 오류 · 공감 격차 · 마음 읽기 과신 · 의인화 · 타인 이해와 사랑
+# Ch7: ToM 시뮬레이션 · 공감 정확도 · 사회적 시뮬레이션 · 종합
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+*.gif
+*.mp4
+
+# 결과 / 로그
+results/
+outputs/
+logs/
+runs/
+*.log
+*.csv
+*.tsv
+
+# ── 매개변수 sweep ───────────────────────────────────────────────────────────
+# 공유 경험도 sweep · 사회적 민감도 sweep · 보고 편향·예측 오차 앙상블
+sweeps/
+param_studies/
+*.db
+*.sqlite
+*.sqlite3
+
+# ── 대규모 시뮬레이션 cache ──────────────────────────────────────────────────
+sim_cache/
+ensemble_cache/
+batch_results/
+
+# ── IDE / Editor ─────────────────────────────────────────────────────────────
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.code-workspace
+*.swp
+*.swo
+*~
+\#*\#
+.\#*
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+.directory
+
+# ── Documentation build ──────────────────────────────────────────────────────
+docs/_build/
+docs/generated/
+site/
+.mkdocs_cache/
+
+# ── LaTeX / 수식 PDF 빌드 ────────────────────────────────────────────────────
+# 일부 문서가 .tex 로 분석·유도 수식 export 하는 경우 대비
+*.aux
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.toc
+*.out
+*.bbl
+*.blg
+*.dvi
+*.lof
+*.lot
+
+# ── Secrets / Credentials ────────────────────────────────────────────────────
+.env.local
+.env.*.local
+secrets.py
+credentials.json
+*.pem
+*.key
+
+# ── Test / lint cache ────────────────────────────────────────────────────────
+.hypothesis/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+
+# ── 데이터 (참조·피험자 데이터 보존, 원자료는 제외) ──────────────────────────
+# 주의: ToM 과제 응답·공감 보고·fMRI/EEG 등 행동/신경 데이터는 IRB·개인정보 정책에 따라 커밋 금지
+data/
+datasets/
+raw/
+processed/
+subjects/
+!data/.gitkeep
